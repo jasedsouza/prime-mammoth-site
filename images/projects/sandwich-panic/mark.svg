@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 353 133" role="img" aria-labelledby="name">
+  <title id="name">Sandwich Panic!</title>
+  <style>
+    svg { --ink: #183e41; --accent: #c34d2f; --paper: #fff0cc; }
+    #mono:target ~ .print { --ink: #172e30; --accent: #172e30; }
+    #mono:target ~ .print .keyline { display: none; }
+  </style>
+  <defs>
+    <!-- Hand-drawn sign capitals. The two lines have independent rhythms. -->
+    <g id="sandwich" fill="none" stroke-linejoin="round" stroke-linecap="square">
+      <path d="M18 4C11 -1 1 1 1 7C1 14 18 10 18 17C18 23 8 25 1 20"/>
+      <path d="M27 22 35 2H38L46 22M30 16H43"/>
+      <path d="M56 22V2L72 22V2"/>
+      <path d="M84 22V2H90C108 1 108 23 90 22Z"/>
+      <path d="M111 2 116 22H119L125 8 130 22H133L138 2"/>
+      <path d="M149 2V22"/>
+      <path d="M177 4C164 -3 155 9 162 18Q168 26 178 20"/>
+      <path d="M190 2V22M207 2V22M191 12H205"/>
+    </g>
+    <g id="panic" fill-rule="evenodd">
+      <path d="M2 80V7Q15 2 33 3C54 3 66 11 65 30C64 50 49 59 26 57L25 79ZM26 20V40C37 41 43 36 43 29Q44 18 26 20Z"/>
+      <path d="M54 80 83 3 106 1 129 78 104 81 101 65 82 65 77 79ZM87 48 99 47 95 25Z"/>
+      <path d="M132 79 133 4 154 2 174 42 173 2 193 0 193 77 173 80 153 40 153 79Z"/>
+      <path d="M199 4 234 2 233 15 228 17 227 62 232 63 231 77 196 80 197 65 203 63 205 20 198 19Z"/>
+      <path d="M294 9 283 25Q276 19 269 19C250 18 247 53 263 57Q275 61 286 48L297 60C286 76 268 84 251 76C228 64 229 35 242 14C255 -6 280 -9 294 9Z"/>
+    </g>
+    <!-- The kicked point lands as a little flying sandwich. The gaps remain in one ink. -->
+    <path id="bang" d="M304 0 332 -5 319 44 305 49ZM296 64Q297 55 307 52L317 50Q324 49 324 56L323 58L297 66ZM298 69 307 67 310 69 314 65 323 63 321 70 299 77Z"/>
+    <g id="headline">
+      <use href="#sandwich" transform="translate(30 10) rotate(-2) scale(1.25 1.01)" stroke="currentColor" stroke-width="11"/>
+      <g transform="translate(16 47) skewX(-7) rotate(-1 150 40)">
+        <use href="#panic"/>
+        <use href="#bang"/>
+      </g>
+    </g>
+  </defs>
+  <g id="mono"/>
+  <g class="print" stroke-linejoin="round">
+    <g class="keyline" color="#fff0cc" fill="#fff0cc" stroke="#fff0cc" stroke-width="6">
+      <use href="#headline"/>
+    </g>
+    <use href="#sandwich" transform="translate(30 10) rotate(-2) scale(1.25 1.01)" stroke="#183e41" stroke-width="6"/>
+    <g transform="translate(16 47) skewX(-7) rotate(-1 150 40)">
+      <use href="#panic" fill="#183e41"/>
+      <use href="#bang" fill="#c34d2f"/>
+    </g>
+  </g>
+</svg>
